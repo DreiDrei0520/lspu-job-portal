@@ -4,8 +4,9 @@
   import path from 'path';
 
   export default defineConfig({
-    // Served from XAMPP at http://localhost/appjobsystem/app/
-    base: '/appjobsystem/app/',
+    // Default "/" works on Vercel. For XAMPP subfolder builds, set
+    // VITE_BASE=/appjobsystem/app/ before running `npm run build`.
+    base: process.env.VITE_BASE ?? '/',
     plugins: [react()],
     resolve: {
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],

@@ -32,13 +32,10 @@ import {
   Briefcase,
   Camera
 } from 'lucide-react'
-import { supabase } from '../utils/supabase-client'
+import { supabase, API_BASE } from '../utils/supabase-client'
 import { projectId, publicAnonKey } from '../utils/supabase/info'
 import jsPDF from 'jspdf'
 import autoTable from 'jspdf-autotable'
-
-// PHP backend (XAMPP) replaces the Supabase/Hono function.
-const API_BASE = `/appjobsystem/api`
 
 interface SuperadminDashboardProps {
   onLogout: () => void

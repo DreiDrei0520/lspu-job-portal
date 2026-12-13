@@ -4,7 +4,9 @@
  * signInWithPassword, signOut, getSession, getUser, updateUser.
  * The session token + user are persisted in localStorage.
  */
-export const API_BASE = `/appjobsystem/api`
+// Configurable so the deployed frontend can point at the hosted PHP backend.
+// Set VITE_API_BASE in Vercel env vars; defaults to the local XAMPP path.
+export const API_BASE = import.meta.env.VITE_API_BASE ?? `/appjobsystem/api`
 
 const TOKEN_KEY = 'lspu_access_token'
 const USER_KEY = 'lspu_user'

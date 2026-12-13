@@ -1,8 +1,5 @@
 import { projectId, publicAnonKey } from './supabase/info.tsx'
-import { getAccessToken } from './supabase-client'
-
-// PHP backend (XAMPP) replaces the Supabase/Hono function.
-const API_BASE = `/appjobsystem/api`
+import { getAccessToken, API_BASE } from './supabase-client'
 
 async function fetchAPI(endpoint: string, options: RequestInit = {}) {
   const token = await getAccessToken()
