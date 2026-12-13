@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react'
 import { api } from '../utils/api'
 import { JobDetailsModal } from './JobDetailsModal'
 import lspuLogo from 'figma:asset/632e126b3f1d7e670d648c8751062fdf02606f8b.png'
-import lspuCampus from '../assets/lspu-los-banos.jpg'
+import lspuCampus from '../assets/lspu-los-banos.png'
 
 interface LandingPageProps {
   onGetStarted: () => void
