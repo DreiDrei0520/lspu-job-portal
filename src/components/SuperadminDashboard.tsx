@@ -37,7 +37,8 @@ import { projectId, publicAnonKey } from '../utils/supabase/info'
 import jsPDF from 'jspdf'
 import autoTable from 'jspdf-autotable'
 
-const API_BASE = `https://${projectId}.supabase.co/functions/v1/make-server-cc72773f`
+// PHP backend (XAMPP) replaces the Supabase/Hono function.
+const API_BASE = `/appjobsystem/api`
 
 interface SuperadminDashboardProps {
   onLogout: () => void

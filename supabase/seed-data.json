@@ -1,0 +1,1017 @@
+{
+  "password": "Demo@12345",
+  "accounts": [
+    {
+      "id": "cc372a96-9f74-43a4-a1ee-584f403d06d3",
+      "email": "superadmin@lspu.edu.ph",
+      "name": "Dr. Ramon Villanueva",
+      "role": "superadmin"
+    },
+    {
+      "id": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+      "email": "hr.admin@lspu.edu.ph",
+      "name": "Maria Lourdes Bautista",
+      "role": "admin"
+    },
+    {
+      "id": "b791a3f0-0007-411f-9363-3f7ca9e71396",
+      "email": "juan.delacruz@demo.com",
+      "name": "Juan Dela Cruz",
+      "role": "applicant"
+    },
+    {
+      "id": "dc26a55b-5772-445c-8eea-45813d4059e5",
+      "email": "angela.reyes@demo.com",
+      "name": "Angela Reyes",
+      "role": "applicant"
+    },
+    {
+      "id": "70f2d07d-ef59-46f3-a118-c2361108d06c",
+      "email": "mark.garcia@demo.com",
+      "name": "Mark Anthony Garcia",
+      "role": "applicant"
+    },
+    {
+      "id": "18485712-a9a1-4332-a9f4-d514e6cd1e01",
+      "email": "kristine.mendoza@demo.com",
+      "name": "Kristine Mendoza",
+      "role": "applicant"
+    },
+    {
+      "id": "1074db44-9db3-4712-b26c-6427ab886bf1",
+      "email": "paolo.ramos@demo.com",
+      "name": "Paolo Ramos",
+      "role": "applicant"
+    }
+  ],
+  "records": [
+    {
+      "key": "user:cc372a96-9f74-43a4-a1ee-584f403d06d3",
+      "value": {
+        "id": "cc372a96-9f74-43a4-a1ee-584f403d06d3",
+        "email": "superadmin@lspu.edu.ph",
+        "name": "Dr. Ramon Villanueva",
+        "role": "superadmin",
+        "status": "active",
+        "createdAt": "2026-08-16T22:15:41.971Z"
+      }
+    },
+    {
+      "key": "user:67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+      "value": {
+        "id": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "email": "hr.admin@lspu.edu.ph",
+        "name": "Maria Lourdes Bautista",
+        "role": "admin",
+        "status": "active",
+        "createdAt": "2026-08-16T22:15:41.974Z"
+      }
+    },
+    {
+      "key": "user:b791a3f0-0007-411f-9363-3f7ca9e71396",
+      "value": {
+        "id": "b791a3f0-0007-411f-9363-3f7ca9e71396",
+        "email": "juan.delacruz@demo.com",
+        "name": "Juan Dela Cruz",
+        "role": "applicant",
+        "firstName": "Juan",
+        "middleName": "Santos",
+        "lastName": "Dela Cruz",
+        "phone": "09171234567",
+        "address": "Brgy. Batong Malake, Los Baños, Laguna",
+        "birthdate": "1996-04-12",
+        "status": "active",
+        "createdAt": "2026-08-16T22:15:41.974Z"
+      }
+    },
+    {
+      "key": "user:dc26a55b-5772-445c-8eea-45813d4059e5",
+      "value": {
+        "id": "dc26a55b-5772-445c-8eea-45813d4059e5",
+        "email": "angela.reyes@demo.com",
+        "name": "Angela Reyes",
+        "role": "applicant",
+        "firstName": "Angela",
+        "middleName": "Mercado",
+        "lastName": "Reyes",
+        "phone": "09182345678",
+        "address": "Brgy. Anos, Los Baños, Laguna",
+        "birthdate": "1994-09-03",
+        "status": "active",
+        "createdAt": "2026-08-16T22:15:41.974Z"
+      }
+    },
+    {
+      "key": "user:70f2d07d-ef59-46f3-a118-c2361108d06c",
+      "value": {
+        "id": "70f2d07d-ef59-46f3-a118-c2361108d06c",
+        "email": "mark.garcia@demo.com",
+        "name": "Mark Anthony Garcia",
+        "role": "applicant",
+        "firstName": "Mark Anthony",
+        "middleName": "Lopez",
+        "lastName": "Garcia",
+        "phone": "09193456789",
+        "address": "Brgy. Real, Calamba City, Laguna",
+        "birthdate": "1998-01-25",
+        "status": "active",
+        "createdAt": "2026-08-16T22:15:41.974Z"
+      }
+    },
+    {
+      "key": "user:18485712-a9a1-4332-a9f4-d514e6cd1e01",
+      "value": {
+        "id": "18485712-a9a1-4332-a9f4-d514e6cd1e01",
+        "email": "kristine.mendoza@demo.com",
+        "name": "Kristine Mendoza",
+        "role": "applicant",
+        "firstName": "Kristine",
+        "middleName": "Aquino",
+        "lastName": "Mendoza",
+        "phone": "09204567890",
+        "address": "Brgy. Mayondon, Los Baños, Laguna",
+        "birthdate": "1992-11-08",
+        "status": "active",
+        "createdAt": "2026-08-16T22:15:41.974Z"
+      }
+    },
+    {
+      "key": "user:1074db44-9db3-4712-b26c-6427ab886bf1",
+      "value": {
+        "id": "1074db44-9db3-4712-b26c-6427ab886bf1",
+        "email": "paolo.ramos@demo.com",
+        "name": "Paolo Ramos",
+        "role": "applicant",
+        "firstName": "Paolo",
+        "middleName": "Cruz",
+        "lastName": "Ramos",
+        "phone": "09215678901",
+        "address": "Brgy. Bayog, Los Baños, Laguna",
+        "birthdate": "1997-06-30",
+        "status": "active",
+        "createdAt": "2026-08-16T22:15:41.974Z"
+      }
+    },
+    {
+      "key": "job:1760000000000",
+      "value": {
+        "id": "job:1760000000000",
+        "title": "Instructor I - Information Technology",
+        "category": "teaching",
+        "type": "full-time",
+        "department": "CCS",
+        "placeOfAssignment": "College of Computer Studies",
+        "salary": "₱38,413 (SG 12)",
+        "educationLevel": "Master's Degree",
+        "qualification": "Bachelor's degree in IT/CS with at least 18 units of MIT/MSCS",
+        "experience": "At least 1 year of teaching or industry experience",
+        "training": "Relevant training in programming or networking",
+        "eligibility": "RA 1080 or CSC Professional (if applicable)",
+        "description": "Handle undergraduate courses in programming, databases and web development. Advise capstone projects and take part in extension activities.",
+        "requirements": "Letter of intent, PDS (CS Form 212), TOR, diploma, certificates of training and employment",
+        "location": "Los Baños",
+        "deadline": "2026-11-14",
+        "status": "active",
+        "createdBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "createdAt": "2026-09-05T22:15:41.975Z"
+      }
+    },
+    {
+      "key": "job:1760000000001",
+      "value": {
+        "id": "job:1760000000001",
+        "title": "Instructor I - Teacher Education",
+        "category": "teaching",
+        "type": "full-time",
+        "department": "CTE",
+        "placeOfAssignment": "College of Teacher Education",
+        "salary": "₱38,413 (SG 12)",
+        "educationLevel": "Master's Degree",
+        "qualification": "Bachelor of Secondary Education with Master's units in Education",
+        "experience": "At least 1 year teaching experience",
+        "training": "8 hours of relevant training",
+        "eligibility": "LET Passer (RA 1080)",
+        "description": "Teach professional education subjects and supervise practice teaching students.",
+        "requirements": "Letter of intent, PDS, TOR, PRC license, certificates",
+        "location": "Los Baños",
+        "deadline": "2026-11-09",
+        "status": "active",
+        "createdBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "createdAt": "2026-09-08T22:15:41.975Z"
+      }
+    },
+    {
+      "key": "job:1760000000002",
+      "value": {
+        "id": "job:1760000000002",
+        "title": "Administrative Aide IV",
+        "category": "non-teaching",
+        "type": "full-time",
+        "department": "Admin",
+        "placeOfAssignment": "Office of the Campus Director",
+        "salary": "₱16,833 (SG 4)",
+        "educationLevel": "Completion of two years in college",
+        "qualification": "Completion of two years studies in college",
+        "experience": "None required",
+        "training": "None required",
+        "eligibility": "CSC Sub-Professional",
+        "description": "Handle records, encode documents and assist with day-to-day office operations.",
+        "requirements": "Letter of intent, PDS, TOR, CSC eligibility",
+        "location": "Los Baños",
+        "deadline": "2026-11-04",
+        "status": "active",
+        "createdBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "createdAt": "2026-09-11T22:15:41.975Z"
+      }
+    },
+    {
+      "key": "job:1760000000003",
+      "value": {
+        "id": "job:1760000000003",
+        "title": "Information Technology Officer I",
+        "category": "non-teaching",
+        "type": "full-time",
+        "department": "ICT Office",
+        "placeOfAssignment": "Management Information Systems Office",
+        "salary": "₱51,304 (SG 19)",
+        "educationLevel": "Bachelor's Degree",
+        "qualification": "Bachelor's degree in IT, CS or ECE",
+        "experience": "2 years of relevant experience",
+        "training": "8 hours of relevant training",
+        "eligibility": "CSC Professional",
+        "description": "Maintain campus systems and network infrastructure, and support the online job portal and enrollment system.",
+        "requirements": "Letter of intent, PDS, TOR, certificates of employment",
+        "location": "Los Baños",
+        "deadline": "2026-11-19",
+        "status": "active",
+        "createdBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "createdAt": "2026-09-14T22:15:41.976Z"
+      }
+    },
+    {
+      "key": "job:1760000000004",
+      "value": {
+        "id": "job:1760000000004",
+        "title": "Registrar Clerk (Contract of Service)",
+        "category": "non-teaching",
+        "type": "contractual",
+        "department": "Registrar",
+        "placeOfAssignment": "Office of the Registrar",
+        "salary": "₱18,000/month",
+        "educationLevel": "Bachelor's Degree",
+        "qualification": "Any 4-year course",
+        "experience": "Office experience is an advantage",
+        "training": "Not applicable",
+        "eligibility": "Not applicable",
+        "description": "Process student records, transcripts and certifications.",
+        "requirements": "Resume, TOR, valid ID",
+        "location": "Los Baños",
+        "deadline": "2026-10-30",
+        "status": "active",
+        "createdBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "createdAt": "2026-09-17T22:15:41.976Z"
+      }
+    },
+    {
+      "key": "job:1760000000005",
+      "value": {
+        "id": "job:1760000000005",
+        "title": "Part-time Lecturer - Mathematics",
+        "category": "teaching",
+        "type": "part-time",
+        "department": "CAS",
+        "placeOfAssignment": "College of Arts and Sciences",
+        "salary": "₱250/hour",
+        "educationLevel": "Bachelor's Degree",
+        "qualification": "BS Mathematics or BSEd Math",
+        "experience": "Teaching experience preferred",
+        "training": "Not applicable",
+        "eligibility": "LET Passer preferred",
+        "description": "Handle General Education mathematics courses (Mathematics in the Modern World).",
+        "requirements": "Letter of intent, PDS, TOR",
+        "location": "Los Baños",
+        "deadline": "2026-10-25",
+        "status": "active",
+        "createdBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "createdAt": "2026-09-20T22:15:41.976Z"
+      }
+    },
+    {
+      "key": "application:1760100000000",
+      "value": {
+        "id": "application:1760100000000",
+        "jobId": "job:1760000000000",
+        "jobTitle": "Instructor I - Information Technology",
+        "jobCategory": "teaching",
+        "applicantId": "b791a3f0-0007-411f-9363-3f7ca9e71396",
+        "applicantName": "Juan Santos Dela Cruz",
+        "applicantEmail": "juan.delacruz@demo.com",
+        "email": "juan.delacruz@demo.com",
+        "firstName": "Juan",
+        "middleName": "Santos",
+        "lastName": "Dela Cruz",
+        "phone": "09171234567",
+        "educations": [
+          {
+            "id": "1",
+            "level": "College",
+            "course": "BS Computer Science",
+            "school": "LSPU Los Baños",
+            "from": "2014",
+            "to": "2018",
+            "units": "Graduate",
+            "yearGraduated": "2018",
+            "honors": "Cum Laude"
+          }
+        ],
+        "workExperiences": [
+          {
+            "id": "1",
+            "position": "Junior Web Developer",
+            "company": "Accenture Philippines",
+            "from": "2019-01-07",
+            "to": "2024-03-15",
+            "salary": "22,000",
+            "grade": "n/a",
+            "appointmentStatus": "Contractual",
+            "governmentService": "No"
+          }
+        ],
+        "agreedToDeclaration": true,
+        "status": "pending",
+        "submittedAt": "2026-10-12T22:15:41.980Z",
+        "createdAt": "2026-10-12T22:15:41.980Z"
+      }
+    },
+    {
+      "key": "notification:1760200000000",
+      "value": {
+        "id": "notification:1760200000000",
+        "type": "new_application",
+        "applicationId": "application:1760100000000",
+        "message": "New application received for job: Instructor I - Information Technology",
+        "createdAt": "2026-10-12T22:15:41.980Z",
+        "read": false
+      }
+    },
+    {
+      "key": "application:1760100000001",
+      "value": {
+        "id": "application:1760100000001",
+        "jobId": "job:1760000000001",
+        "jobTitle": "Instructor I - Teacher Education",
+        "jobCategory": "teaching",
+        "applicantId": "dc26a55b-5772-445c-8eea-45813d4059e5",
+        "applicantName": "Angela Mercado Reyes",
+        "applicantEmail": "angela.reyes@demo.com",
+        "email": "angela.reyes@demo.com",
+        "firstName": "Angela",
+        "middleName": "Mercado",
+        "lastName": "Reyes",
+        "phone": "09182345678",
+        "educations": [
+          {
+            "id": "1",
+            "level": "College",
+            "course": "Bachelor of Secondary Education - English",
+            "school": "UPLB",
+            "from": "2014",
+            "to": "2018",
+            "units": "Graduate",
+            "yearGraduated": "2018",
+            "honors": ""
+          }
+        ],
+        "workExperiences": [
+          {
+            "id": "1",
+            "position": "Teacher I",
+            "company": "Los Baños National High School",
+            "from": "2018-06-01",
+            "to": "2025-05-31",
+            "salary": "22,000",
+            "grade": "n/a",
+            "appointmentStatus": "Contractual",
+            "governmentService": "No"
+          }
+        ],
+        "agreedToDeclaration": true,
+        "status": "under review",
+        "submittedAt": "2026-10-07T22:15:41.981Z",
+        "createdAt": "2026-10-07T22:15:41.981Z",
+        "updatedAt": "2026-10-09T22:15:41.981Z"
+      }
+    },
+    {
+      "key": "notification:1760200000001",
+      "value": {
+        "id": "notification:1760200000001",
+        "type": "new_application",
+        "applicationId": "application:1760100000001",
+        "message": "New application received for job: Instructor I - Teacher Education",
+        "createdAt": "2026-10-07T22:15:41.981Z",
+        "read": true
+      }
+    },
+    {
+      "key": "notification:1760300000001",
+      "value": {
+        "id": "notification:1760300000001",
+        "type": "status_update",
+        "userId": "dc26a55b-5772-445c-8eea-45813d4059e5",
+        "applicationId": "application:1760100000001",
+        "message": "Your application status has been updated to: under review",
+        "createdAt": "2026-10-09T22:15:41.981Z",
+        "read": false
+      }
+    },
+    {
+      "key": "application:1760100000002",
+      "value": {
+        "id": "application:1760100000002",
+        "jobId": "job:1760000000003",
+        "jobTitle": "Information Technology Officer I",
+        "jobCategory": "non-teaching",
+        "applicantId": "70f2d07d-ef59-46f3-a118-c2361108d06c",
+        "applicantName": "Mark Anthony Lopez Garcia",
+        "applicantEmail": "mark.garcia@demo.com",
+        "email": "mark.garcia@demo.com",
+        "firstName": "Mark Anthony",
+        "middleName": "Lopez",
+        "lastName": "Garcia",
+        "phone": "09193456789",
+        "educations": [
+          {
+            "id": "1",
+            "level": "College",
+            "course": "BS Information Technology",
+            "school": "LSPU Santa Cruz",
+            "from": "2014",
+            "to": "2018",
+            "units": "Graduate",
+            "yearGraduated": "2018",
+            "honors": ""
+          }
+        ],
+        "workExperiences": [
+          {
+            "id": "1",
+            "position": "Network Administrator",
+            "company": "PLDT Enterprise",
+            "from": "2020-02-03",
+            "to": "2025-08-29",
+            "salary": "22,000",
+            "grade": "n/a",
+            "appointmentStatus": "Contractual",
+            "governmentService": "No"
+          }
+        ],
+        "agreedToDeclaration": true,
+        "status": "interview scheduled",
+        "submittedAt": "2026-10-03T22:15:41.981Z",
+        "createdAt": "2026-10-03T22:15:41.981Z",
+        "updatedAt": "2026-10-05T22:15:41.981Z",
+        "interviewDate": "2026-10-19T22:15:41.978Z",
+        "interviewVenue": "HR Conference Room, Admin Building",
+        "interviewNotes": "Please bring original copies of your TOR and certificates."
+      }
+    },
+    {
+      "key": "notification:1760200000002",
+      "value": {
+        "id": "notification:1760200000002",
+        "type": "new_application",
+        "applicationId": "application:1760100000002",
+        "message": "New application received for job: Information Technology Officer I",
+        "createdAt": "2026-10-03T22:15:41.981Z",
+        "read": true
+      }
+    },
+    {
+      "key": "notification:1760300000002",
+      "value": {
+        "id": "notification:1760300000002",
+        "type": "status_update",
+        "userId": "70f2d07d-ef59-46f3-a118-c2361108d06c",
+        "applicationId": "application:1760100000002",
+        "message": "Your application status has been updated to: interview scheduled",
+        "createdAt": "2026-10-05T22:15:41.981Z",
+        "read": false
+      }
+    },
+    {
+      "key": "application:1760100000003",
+      "value": {
+        "id": "application:1760100000003",
+        "jobId": "job:1760000000000",
+        "jobTitle": "Instructor I - Information Technology",
+        "jobCategory": "teaching",
+        "applicantId": "18485712-a9a1-4332-a9f4-d514e6cd1e01",
+        "applicantName": "Kristine Aquino Mendoza",
+        "applicantEmail": "kristine.mendoza@demo.com",
+        "email": "kristine.mendoza@demo.com",
+        "firstName": "Kristine",
+        "middleName": "Aquino",
+        "lastName": "Mendoza",
+        "phone": "09204567890",
+        "educations": [
+          {
+            "id": "1",
+            "level": "College",
+            "course": "BS Information Technology",
+            "school": "Colegio de San Juan de Letran",
+            "from": "2014",
+            "to": "2018",
+            "units": "Graduate",
+            "yearGraduated": "2018",
+            "honors": "Magna Cum Laude"
+          }
+        ],
+        "workExperiences": [
+          {
+            "id": "1",
+            "position": "Instructor",
+            "company": "STI College Calamba",
+            "from": "2017-06-01",
+            "to": "2025-05-31",
+            "salary": "22,000",
+            "grade": "n/a",
+            "appointmentStatus": "Contractual",
+            "governmentService": "No"
+          }
+        ],
+        "agreedToDeclaration": true,
+        "status": "hired",
+        "submittedAt": "2026-09-15T22:15:41.981Z",
+        "createdAt": "2026-09-15T22:15:41.981Z",
+        "updatedAt": "2026-09-17T22:15:41.981Z"
+      }
+    },
+    {
+      "key": "notification:1760200000003",
+      "value": {
+        "id": "notification:1760200000003",
+        "type": "new_application",
+        "applicationId": "application:1760100000003",
+        "message": "New application received for job: Instructor I - Information Technology",
+        "createdAt": "2026-09-15T22:15:41.981Z",
+        "read": true
+      }
+    },
+    {
+      "key": "notification:1760300000003",
+      "value": {
+        "id": "notification:1760300000003",
+        "type": "status_update",
+        "userId": "18485712-a9a1-4332-a9f4-d514e6cd1e01",
+        "applicationId": "application:1760100000003",
+        "message": "Your application status has been updated to: hired",
+        "createdAt": "2026-09-17T22:15:41.981Z",
+        "read": false
+      }
+    },
+    {
+      "key": "application:1760100000004",
+      "value": {
+        "id": "application:1760100000004",
+        "jobId": "job:1760000000002",
+        "jobTitle": "Administrative Aide IV",
+        "jobCategory": "non-teaching",
+        "applicantId": "1074db44-9db3-4712-b26c-6427ab886bf1",
+        "applicantName": "Paolo Cruz Ramos",
+        "applicantEmail": "paolo.ramos@demo.com",
+        "email": "paolo.ramos@demo.com",
+        "firstName": "Paolo",
+        "middleName": "Cruz",
+        "lastName": "Ramos",
+        "phone": "09215678901",
+        "educations": [
+          {
+            "id": "1",
+            "level": "College",
+            "course": "BS Office Administration",
+            "school": "Laguna College",
+            "from": "2014",
+            "to": "2018",
+            "units": "Graduate",
+            "yearGraduated": "2018",
+            "honors": ""
+          }
+        ],
+        "workExperiences": [
+          {
+            "id": "1",
+            "position": "Office Clerk",
+            "company": "Municipal Hall of Bay",
+            "from": "2021-03-01",
+            "to": "2024-12-31",
+            "salary": "22,000",
+            "grade": "n/a",
+            "appointmentStatus": "Contractual",
+            "governmentService": "No"
+          }
+        ],
+        "agreedToDeclaration": true,
+        "status": "rejected",
+        "submittedAt": "2026-09-25T22:15:41.981Z",
+        "createdAt": "2026-09-25T22:15:41.981Z",
+        "updatedAt": "2026-09-27T22:15:41.981Z"
+      }
+    },
+    {
+      "key": "notification:1760200000004",
+      "value": {
+        "id": "notification:1760200000004",
+        "type": "new_application",
+        "applicationId": "application:1760100000004",
+        "message": "New application received for job: Administrative Aide IV",
+        "createdAt": "2026-09-25T22:15:41.981Z",
+        "read": true
+      }
+    },
+    {
+      "key": "notification:1760300000004",
+      "value": {
+        "id": "notification:1760300000004",
+        "type": "status_update",
+        "userId": "1074db44-9db3-4712-b26c-6427ab886bf1",
+        "applicationId": "application:1760100000004",
+        "message": "Your application status has been updated to: rejected",
+        "createdAt": "2026-09-27T22:15:41.981Z",
+        "read": false
+      }
+    },
+    {
+      "key": "application:1760100000005",
+      "value": {
+        "id": "application:1760100000005",
+        "jobId": "job:1760000000003",
+        "jobTitle": "Information Technology Officer I",
+        "jobCategory": "non-teaching",
+        "applicantId": "b791a3f0-0007-411f-9363-3f7ca9e71396",
+        "applicantName": "Juan Santos Dela Cruz",
+        "applicantEmail": "juan.delacruz@demo.com",
+        "email": "juan.delacruz@demo.com",
+        "firstName": "Juan",
+        "middleName": "Santos",
+        "lastName": "Dela Cruz",
+        "phone": "09171234567",
+        "educations": [
+          {
+            "id": "1",
+            "level": "College",
+            "course": "BS Computer Science",
+            "school": "LSPU Los Baños",
+            "from": "2014",
+            "to": "2018",
+            "units": "Graduate",
+            "yearGraduated": "2018",
+            "honors": "Cum Laude"
+          }
+        ],
+        "workExperiences": [
+          {
+            "id": "1",
+            "position": "Junior Web Developer",
+            "company": "Accenture Philippines",
+            "from": "2019-01-07",
+            "to": "2024-03-15",
+            "salary": "22,000",
+            "grade": "n/a",
+            "appointmentStatus": "Contractual",
+            "governmentService": "No"
+          }
+        ],
+        "agreedToDeclaration": true,
+        "status": "under review",
+        "submittedAt": "2026-10-09T22:15:41.981Z",
+        "createdAt": "2026-10-09T22:15:41.981Z",
+        "updatedAt": "2026-10-11T22:15:41.981Z"
+      }
+    },
+    {
+      "key": "notification:1760200000005",
+      "value": {
+        "id": "notification:1760200000005",
+        "type": "new_application",
+        "applicationId": "application:1760100000005",
+        "message": "New application received for job: Information Technology Officer I",
+        "createdAt": "2026-10-09T22:15:41.981Z",
+        "read": true
+      }
+    },
+    {
+      "key": "notification:1760300000005",
+      "value": {
+        "id": "notification:1760300000005",
+        "type": "status_update",
+        "userId": "b791a3f0-0007-411f-9363-3f7ca9e71396",
+        "applicationId": "application:1760100000005",
+        "message": "Your application status has been updated to: under review",
+        "createdAt": "2026-10-11T22:15:41.981Z",
+        "read": false
+      }
+    },
+    {
+      "key": "application:1760100000006",
+      "value": {
+        "id": "application:1760100000006",
+        "jobId": "job:1760000000005",
+        "jobTitle": "Part-time Lecturer - Mathematics",
+        "jobCategory": "teaching",
+        "applicantId": "dc26a55b-5772-445c-8eea-45813d4059e5",
+        "applicantName": "Angela Mercado Reyes",
+        "applicantEmail": "angela.reyes@demo.com",
+        "email": "angela.reyes@demo.com",
+        "firstName": "Angela",
+        "middleName": "Mercado",
+        "lastName": "Reyes",
+        "phone": "09182345678",
+        "educations": [
+          {
+            "id": "1",
+            "level": "College",
+            "course": "Bachelor of Secondary Education - English",
+            "school": "UPLB",
+            "from": "2014",
+            "to": "2018",
+            "units": "Graduate",
+            "yearGraduated": "2018",
+            "honors": ""
+          }
+        ],
+        "workExperiences": [
+          {
+            "id": "1",
+            "position": "Teacher I",
+            "company": "Los Baños National High School",
+            "from": "2018-06-01",
+            "to": "2025-05-31",
+            "salary": "22,000",
+            "grade": "n/a",
+            "appointmentStatus": "Contractual",
+            "governmentService": "No"
+          }
+        ],
+        "agreedToDeclaration": true,
+        "status": "pending",
+        "submittedAt": "2026-10-14T22:15:41.981Z",
+        "createdAt": "2026-10-14T22:15:41.981Z"
+      }
+    },
+    {
+      "key": "notification:1760200000006",
+      "value": {
+        "id": "notification:1760200000006",
+        "type": "new_application",
+        "applicationId": "application:1760100000006",
+        "message": "New application received for job: Part-time Lecturer - Mathematics",
+        "createdAt": "2026-10-14T22:15:41.981Z",
+        "read": false
+      }
+    },
+    {
+      "key": "evaluation:1760400000000",
+      "value": {
+        "id": "evaluation:1760400000000",
+        "applicationId": "application:1760100000003",
+        "applicantId": "18485712-a9a1-4332-a9f4-d514e6cd1e01",
+        "applicantName": "Kristine Aquino Mendoza",
+        "position": "Instructor I - Information Technology",
+        "jobCategory": "teaching",
+        "evaluationType": "teaching",
+        "evaluatedBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "evaluatorName": "Maria Lourdes Bautista",
+        "education": {
+          "score": 38,
+          "total": 40,
+          "relevance": 33,
+          "masteralUnits": 5,
+          "doctoralUnits": 0
+        },
+        "experience": {
+          "score": 18,
+          "total": 20,
+          "years": 5,
+          "additional": 0
+        },
+        "training": {
+          "score": 9,
+          "total": 10,
+          "relevance": 9,
+          "additional": 0
+        },
+        "eligibility": {
+          "score": 10,
+          "points": 10
+        },
+        "accomplishments": {
+          "score": 4,
+          "points": 4
+        },
+        "potential": {
+          "score": 13,
+          "interviewTotal": 60,
+          "communication": 8,
+          "analytical": 8,
+          "leadership": 7,
+          "personality": 9,
+          "relationship": 8,
+          "jobFit": 9,
+          "achievement": 7,
+          "aptitudeTest": 4
+        },
+        "summary": {
+          "education": 38,
+          "experience": 18,
+          "training": 9,
+          "eligibility": 10,
+          "accomplishments": 4,
+          "potential": 13,
+          "remarks": "Strong teaching background and excellent demo lesson.",
+          "recommendation": "Recommended for appointment",
+          "total": 92
+        },
+        "educationScore": 38,
+        "educationPoints": 38,
+        "experienceScore": 18,
+        "experiencePoints": 18,
+        "trainingScore": 9,
+        "trainingPoints": 9,
+        "eligibilityScore": 10,
+        "eligibilityPoints": 10,
+        "accomplishmentsScore": 4,
+        "accomplishmentsPoints": 4,
+        "potentialScore": 13,
+        "potentialPoints": 13,
+        "totalScore": 92,
+        "remarks": "Strong teaching background and excellent demo lesson.",
+        "recommendation": "Recommended for appointment",
+        "evaluatedAt": "2026-09-18T22:15:41.982Z",
+        "createdAt": "2026-09-18T22:15:41.982Z"
+      }
+    },
+    {
+      "key": "evaluation:1760400000001",
+      "value": {
+        "id": "evaluation:1760400000001",
+        "applicationId": "application:1760100000002",
+        "applicantId": "70f2d07d-ef59-46f3-a118-c2361108d06c",
+        "applicantName": "Mark Anthony Lopez Garcia",
+        "position": "Information Technology Officer I",
+        "jobCategory": "non-teaching",
+        "evaluationType": "non-teaching",
+        "evaluatedBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "evaluatorName": "Maria Lourdes Bautista",
+        "education": {
+          "score": 30,
+          "total": 40,
+          "relevance": 25,
+          "masteralUnits": 5,
+          "doctoralUnits": 0
+        },
+        "experience": {
+          "score": 15,
+          "total": 20,
+          "years": 5,
+          "additional": 0
+        },
+        "training": {
+          "score": 7,
+          "total": 10,
+          "relevance": 7,
+          "additional": 0
+        },
+        "eligibility": {
+          "score": 10,
+          "points": 10
+        },
+        "accomplishments": {
+          "score": 3,
+          "points": 3
+        },
+        "potential": {
+          "score": 11,
+          "interviewTotal": 60,
+          "communication": 8,
+          "analytical": 8,
+          "leadership": 7,
+          "personality": 9,
+          "relationship": 8,
+          "jobFit": 9,
+          "achievement": 7,
+          "aptitudeTest": 4
+        },
+        "summary": {
+          "education": 30,
+          "experience": 15,
+          "training": 7,
+          "eligibility": 10,
+          "accomplishments": 3,
+          "potential": 11,
+          "remarks": "Solid networking experience; for final interview.",
+          "recommendation": "Proceed to panel interview",
+          "total": 76
+        },
+        "educationScore": 30,
+        "educationPoints": 30,
+        "experienceScore": 15,
+        "experiencePoints": 15,
+        "trainingScore": 7,
+        "trainingPoints": 7,
+        "eligibilityScore": 10,
+        "eligibilityPoints": 10,
+        "accomplishmentsScore": 3,
+        "accomplishmentsPoints": 3,
+        "potentialScore": 11,
+        "potentialPoints": 11,
+        "totalScore": 76,
+        "remarks": "Solid networking experience; for final interview.",
+        "recommendation": "Proceed to panel interview",
+        "evaluatedAt": "2026-10-06T22:15:41.982Z",
+        "createdAt": "2026-10-06T22:15:41.982Z"
+      }
+    },
+    {
+      "key": "evaluation:1760400000002",
+      "value": {
+        "id": "evaluation:1760400000002",
+        "applicationId": "application:1760100000001",
+        "applicantId": "dc26a55b-5772-445c-8eea-45813d4059e5",
+        "applicantName": "Angela Mercado Reyes",
+        "position": "Instructor I - Teacher Education",
+        "jobCategory": "teaching",
+        "evaluationType": "teaching",
+        "evaluatedBy": "67f5ee77-a38c-44c1-8b8c-65294bfa713d",
+        "evaluatorName": "Maria Lourdes Bautista",
+        "education": {
+          "score": 32,
+          "total": 40,
+          "relevance": 27,
+          "masteralUnits": 5,
+          "doctoralUnits": 0
+        },
+        "experience": {
+          "score": 17,
+          "total": 20,
+          "years": 5,
+          "additional": 0
+        },
+        "training": {
+          "score": 8,
+          "total": 10,
+          "relevance": 8,
+          "additional": 0
+        },
+        "eligibility": {
+          "score": 10,
+          "points": 10
+        },
+        "accomplishments": {
+          "score": 3,
+          "points": 3
+        },
+        "potential": {
+          "score": 12,
+          "interviewTotal": 60,
+          "communication": 8,
+          "analytical": 8,
+          "leadership": 7,
+          "personality": 9,
+          "relationship": 8,
+          "jobFit": 9,
+          "achievement": 7,
+          "aptitudeTest": 4
+        },
+        "summary": {
+          "education": 32,
+          "experience": 17,
+          "training": 8,
+          "eligibility": 10,
+          "accomplishments": 3,
+          "potential": 12,
+          "remarks": "Licensed teacher with 7 years of experience.",
+          "recommendation": "For further evaluation",
+          "total": 82
+        },
+        "educationScore": 32,
+        "educationPoints": 32,
+        "experienceScore": 17,
+        "experiencePoints": 17,
+        "trainingScore": 8,
+        "trainingPoints": 8,
+        "eligibilityScore": 10,
+        "eligibilityPoints": 10,
+        "accomplishmentsScore": 3,
+        "accomplishmentsPoints": 3,
+        "potentialScore": 12,
+        "potentialPoints": 12,
+        "totalScore": 82,
+        "remarks": "Licensed teacher with 7 years of experience.",
+        "recommendation": "For further evaluation",
+        "evaluatedAt": "2026-10-10T22:15:41.982Z",
+        "createdAt": "2026-10-10T22:15:41.982Z"
+      }
+    }
+  ]
+}

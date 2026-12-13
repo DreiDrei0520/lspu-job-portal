@@ -1,7 +1,8 @@
 import { projectId, publicAnonKey } from './supabase/info.tsx'
 import { getAccessToken } from './supabase-client'
 
-const API_BASE = `https://${projectId}.supabase.co/functions/v1/make-server-cc72773f`
+// PHP backend (XAMPP) replaces the Supabase/Hono function.
+const API_BASE = `/appjobsystem/api`
 
 async function fetchAPI(endpoint: string, options: RequestInit = {}) {
   const token = await getAccessToken()

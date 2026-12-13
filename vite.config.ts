@@ -4,6 +4,8 @@
   import path from 'path';
 
   export default defineConfig({
+    // Served from XAMPP at http://localhost/appjobsystem/app/
+    base: '/appjobsystem/app/',
     plugins: [react()],
     resolve: {
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
