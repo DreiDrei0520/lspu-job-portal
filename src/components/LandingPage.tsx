@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react'
 import { api } from '../utils/api'
 import { JobDetailsModal } from './JobDetailsModal'
 import lspuLogo from 'figma:asset/632e126b3f1d7e670d648c8751062fdf02606f8b.png'
+import lspuCampus from '../assets/lspu-los-banos.jpg'
 
 interface LandingPageProps {
   onGetStarted: () => void
@@ -174,8 +175,8 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
             </div>
             <div>
               <img
-                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwdGVhbSUyMHByb2Zlc3Npb25hbHN8ZW58MXx8fHwxNzYwNTQyODY4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                alt="Diverse professionals"
+                src={lspuCampus}
+                alt="LSPU Los Baños Campus"
                 className="rounded-2xl shadow-2xl w-full"
               />
             </div>
